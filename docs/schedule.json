@@ -1,7 +1,7 @@
 {
   "school": "МОУ СОШ №12 им. В.Ф. Суханова",
   "timezone": "Europe/Saratov",
-  "updatedAt": "2026-12-17T02:16:51+04:00",
+  "updatedAt": "2026-12-18T00:28:29+04:00",
   "defaultClass": "11б (ТЕХ)",
   "bells": {
     "1": {
@@ -38,66 +38,66 @@
     }
   },
   "days": {
-    "2026-12-17": {
-      "dayOfWeek": "Четверг",
-      "sourceUrl": "https://nsportal.ru/sites/default/files/2026/12/16/raspisanie_na_chetverg_17.12.pdf",
+    "2026-12-18": {
+      "dayOfWeek": "Пятница",
+      "sourceUrl": "https://nsportal.ru/sites/default/files/2026/12/17/raspisanie_na_pyatnitsu_18.12_.pdf",
       "classes": {
         "5а": [
           {
-            "number": 1,
-            "subject": "Русский язык",
+            "number": 2,
+            "subject": "Классный час",
             "teacher": "",
             "room": "409",
-            "startTime": "08:00",
-            "endTime": "08:40"
-          },
-          {
-            "number": 2,
-            "subject": "Проектно- исследовательская деятельность",
-            "teacher": "",
-            "room": "300",
             "startTime": "08:50",
             "endTime": "09:30"
           },
           {
             "number": 3,
-            "subject": "Математика",
+            "subject": "История",
             "teacher": "",
-            "room": "304",
+            "room": "412",
             "startTime": "09:45",
             "endTime": "10:25"
           },
           {
             "number": 4,
-            "subject": "Труд (технология)",
+            "subject": "Математика",
             "teacher": "",
-            "room": "309",
+            "room": "304",
             "startTime": "10:40",
             "endTime": "11:20"
           },
           {
             "number": 5,
-            "subject": "Легкая атлетика",
+            "subject": "Литература",
             "teacher": "",
-            "room": "",
+            "room": "409",
             "startTime": "11:35",
             "endTime": "12:15"
           },
           {
             "number": 6,
-            "subject": "Труд (технология)",
+            "subject": "Русский язык",
             "teacher": "",
-            "room": "309",
+            "room": "409",
             "startTime": "12:30",
             "endTime": "13:10"
+          },
+          {
+            "number": 7,
+            "subject": "География",
+            "teacher": "",
+            "room": "303",
+            "startTime": "13:20",
+            "endTime": "14:00"
           }
         ],
         "5б": [
           {
             "number": 1,
-            "subject": "Английский язык",
+            "subject": "География",
             "teacher": "",
-            "room": "222/309",
+            "room": "303",
             "startTime": "08:00",
             "endTime": "08:40"
           },
@@ -111,41 +111,57 @@
           },
           {
             "number": 3,
-            "subject": "История",
+            "subject": "Биология",
             "teacher": "",
-            "room": "412",
+            "room": "300",
             "startTime": "09:45",
             "endTime": "10:25"
           },
           {
             "number": 4,
-            "subject": "Русский язык",
+            "subject": "Духовно-нравстенная культура России",
             "teacher": "",
-            "room": "407",
+            "room": "412",
             "startTime": "10:40",
             "endTime": "11:20"
           },
           {
             "number": 5,
-            "subject": "Литература",
+            "subject": "Русский язык",
             "teacher": "",
             "room": "407",
             "startTime": "11:35",
             "endTime": "12:15"
+          },
+          {
+            "number": 6,
+            "subject": "История",
+            "teacher": "",
+            "room": "412",
+            "startTime": "12:30",
+            "endTime": "13:10"
           }
         ],
         "5в": [
           {
-            "number": 2,
-            "subject": "Русский язык",
+            "number": 1,
+            "subject": "Физическая культура",
             "teacher": "",
-            "room": "409",
+            "room": "",
+            "startTime": "08:00",
+            "endTime": "08:40"
+          },
+          {
+            "number": 2,
+            "subject": "История",
+            "teacher": "",
+            "room": "411",
             "startTime": "08:50",
             "endTime": "09:30"
           },
           {
             "number": 3,
-            "subject": "История",
+            "subject": "Духовно-нравстенная культура России",
             "teacher": "",
             "room": "411",
             "startTime": "09:45",
@@ -153,9 +169,59 @@
           },
           {
             "number": 4,
+            "subject": "Русский язык",
+            "teacher": "",
+            "room": "409",
+            "startTime": "10:40",
+            "endTime": "11:20"
+          },
+          {
+            "number": 5,
             "subject": "Математика",
             "teacher": "",
             "room": "307",
+            "startTime": "11:35",
+            "endTime": "12:15"
+          },
+          {
+            "number": 6,
+            "subject": "Изобразительное искусство",
+            "teacher": "",
+            "room": "420",
+            "startTime": "12:30",
+            "endTime": "13:10"
+          }
+        ],
+        "5г": [
+          {
+            "number": 1,
+            "subject": "Биология",
+            "teacher": "",
+            "room": "300",
+            "startTime": "08:00",
+            "endTime": "08:40"
+          },
+          {
+            "number": 2,
+            "subject": "Русский язык",
+            "teacher": "",
+            "room": "405",
+            "startTime": "08:50",
+            "endTime": "09:30"
+          },
+          {
+            "number": 3,
+            "subject": "География",
+            "teacher": "",
+            "room": "303",
+            "startTime": "09:45",
+            "endTime": "10:25"
+          },
+          {
+            "number": 4,
+            "subject": "Физическая культура",
+            "teacher": "",
+            "room": "",
             "startTime": "10:40",
             "endTime": "11:20"
           },
@@ -163,7 +229,115 @@
             "number": 5,
             "subject": "Литература",
             "teacher": "",
-            "room": "409",
+            "room": "405",
+            "startTime": "11:35",
+            "endTime": "12:15"
+          },
+          {
+            "number": 6,
+            "subject": "Математика",
+            "teacher": "",
+            "room": "307",
+            "startTime": "12:30",
+            "endTime": "13:10"
+          }
+        ],
+        "6а": [
+          {
+            "number": 1,
+            "subject": "Классный час",
+            "teacher": "",
+            "room": "307",
+            "startTime": "08:00",
+            "endTime": "08:40"
+          },
+          {
+            "number": 2,
+            "subject": "Музыка",
+            "teacher": "",
+            "room": "21",
+            "startTime": "08:50",
+            "endTime": "09:30"
+          },
+          {
+            "number": 3,
+            "subject": "Математика",
+            "teacher": "",
+            "room": "307",
+            "startTime": "09:45",
+            "endTime": "10:25"
+          },
+          {
+            "number": 4,
+            "subject": "Физическая культура",
+            "teacher": "",
+            "room": "",
+            "startTime": "10:40",
+            "endTime": "11:20"
+          },
+          {
+            "number": 5,
+            "subject": "Русский язык",
+            "teacher": "",
+            "room": "404",
+            "startTime": "11:35",
+            "endTime": "12:15"
+          },
+          {
+            "number": 6,
+            "subject": "Русский язык",
+            "teacher": "",
+            "room": "404",
+            "startTime": "12:30",
+            "endTime": "13:10"
+          },
+          {
+            "number": 7,
+            "subject": "Английский язык 2 группа",
+            "teacher": "",
+            "room": "403",
+            "startTime": "13:20",
+            "endTime": "14:00"
+          }
+        ],
+        "6б": [
+          {
+            "number": 1,
+            "subject": "Математика",
+            "teacher": "",
+            "room": "306",
+            "startTime": "08:00",
+            "endTime": "08:40"
+          },
+          {
+            "number": 2,
+            "subject": "Литература",
+            "teacher": "",
+            "room": "404",
+            "startTime": "08:50",
+            "endTime": "09:30"
+          },
+          {
+            "number": 3,
+            "subject": "Биология",
+            "teacher": "",
+            "room": "316",
+            "startTime": "09:45",
+            "endTime": "10:25"
+          },
+          {
+            "number": 4,
+            "subject": "Русский язык",
+            "teacher": "",
+            "room": "404",
+            "startTime": "10:40",
+            "endTime": "11:20"
+          },
+          {
+            "number": 5,
+            "subject": "Музыка",
+            "teacher": "",
+            "room": "21",
             "startTime": "11:35",
             "endTime": "12:15"
           },
@@ -171,197 +345,39 @@
             "number": 6,
             "subject": "Английский язык",
             "teacher": "",
-            "room": "403/222",
+            "room": "309/403",
             "startTime": "12:30",
             "endTime": "13:10"
           },
           {
             "number": 7,
-            "subject": "Основы финансовой грамотности",
-            "teacher": "",
-            "room": "412",
-            "startTime": "13:20",
-            "endTime": "14:00"
-          }
-        ],
-        "5г": [
-          {
-            "number": 1,
-            "subject": "История",
-            "teacher": "",
-            "room": "411",
-            "startTime": "08:00",
-            "endTime": "08:40"
-          },
-          {
-            "number": 2,
-            "subject": "Математика",
-            "teacher": "",
-            "room": "307",
-            "startTime": "08:50",
-            "endTime": "09:30"
-          },
-          {
-            "number": 3,
-            "subject": "Литература",
-            "teacher": "",
-            "room": "405",
-            "startTime": "09:45",
-            "endTime": "10:25"
-          },
-          {
-            "number": 4,
-            "subject": "Русский язык",
-            "teacher": "",
-            "room": "405",
-            "startTime": "10:40",
-            "endTime": "11:20"
-          }
-        ],
-        "6а": [
-          {
-            "number": 2,
-            "subject": "Русский язык",
-            "teacher": "",
-            "room": "404",
-            "startTime": "08:50",
-            "endTime": "09:30"
-          },
-          {
-            "number": 3,
-            "subject": "Литература",
-            "teacher": "",
-            "room": "404",
-            "startTime": "09:45",
-            "endTime": "10:25"
-          },
-          {
-            "number": 4,
-            "subject": "Английский язык 2 группа",
-            "teacher": "",
-            "room": "403",
-            "startTime": "10:40",
-            "endTime": "11:20"
-          },
-          {
-            "number": 5,
-            "subject": "Труд (технология )",
-            "teacher": "",
-            "room": "309",
-            "startTime": "11:35",
-            "endTime": "12:15"
-          },
-          {
-            "number": 6,
-            "subject": "История",
-            "teacher": "",
-            "room": "412",
-            "startTime": "12:30",
-            "endTime": "13:10"
-          },
-          {
-            "number": 7,
-            "subject": "Математика",
-            "teacher": "",
-            "room": "307",
-            "startTime": "13:20",
-            "endTime": "14:00"
-          },
-          {
-            "number": 8,
-            "subject": "Россия -мои горизонты",
-            "teacher": "",
-            "room": "307",
-            "startTime": "14:20",
-            "endTime": "15:00"
-          }
-        ],
-        "6б": [
-          {
-            "number": 1,
-            "subject": "Информационная безопасность",
-            "teacher": "",
-            "room": "313",
-            "startTime": "08:00",
-            "endTime": "08:40"
-          },
-          {
-            "number": 2,
-            "subject": "Легкая атлетика",
-            "teacher": "",
-            "room": "",
-            "startTime": "08:50",
-            "endTime": "09:30"
-          },
-          {
-            "number": 3,
-            "subject": "Труд (технология)",
-            "teacher": "",
-            "room": "309",
-            "startTime": "09:45",
-            "endTime": "10:25"
-          },
-          {
-            "number": 4,
-            "subject": "Русский язык",
-            "teacher": "",
-            "room": "409",
-            "startTime": "10:40",
-            "endTime": "11:20"
-          },
-          {
-            "number": 5,
-            "subject": "История",
-            "teacher": "",
-            "room": "412",
-            "startTime": "11:35",
-            "endTime": "12:15"
-          },
-          {
-            "number": 6,
-            "subject": "Математика",
-            "teacher": "",
-            "room": "306",
-            "startTime": "12:30",
-            "endTime": "13:10"
-          },
-          {
-            "number": 7,
-            "subject": "Консультация",
+            "subject": "Классный час",
             "teacher": "",
             "room": "306",
             "startTime": "13:20",
             "endTime": "14:00"
-          },
-          {
-            "number": 8,
-            "subject": "Россия -мои горизонты",
-            "teacher": "",
-            "room": "306",
-            "startTime": "14:20",
-            "endTime": "15:00"
           }
         ],
         "6в": [
           {
             "number": 1,
-            "subject": "Математика",
+            "subject": "Английский язык",
             "teacher": "",
-            "room": "307",
+            "room": "309/408",
             "startTime": "08:00",
             "endTime": "08:40"
           },
           {
             "number": 2,
-            "subject": "Изобразительное искусство",
+            "subject": "Математика",
             "teacher": "",
-            "room": "420",
+            "room": "307",
             "startTime": "08:50",
             "endTime": "09:30"
           },
           {
             "number": 3,
-            "subject": "Русский язык",
+            "subject": "Литература",
             "teacher": "",
             "room": "406",
             "startTime": "09:45",
@@ -369,467 +385,101 @@
           },
           {
             "number": 4,
-            "subject": "Английский язык 2 группа",
+            "subject": "Биология",
             "teacher": "",
-            "room": "222",
+            "room": "300",
             "startTime": "10:40",
             "endTime": "11:20"
           },
           {
             "number": 5,
-            "subject": "Руссккий язык",
+            "subject": "История",
             "teacher": "",
-            "room": "404",
+            "room": "412",
             "startTime": "11:35",
             "endTime": "12:15"
           },
           {
             "number": 6,
-            "subject": "Россия -мои горизонты",
+            "subject": "Музыка",
             "teacher": "",
-            "room": "313",
+            "room": "21",
             "startTime": "12:30",
             "endTime": "13:10"
+          },
+          {
+            "number": 7,
+            "subject": "Классный час",
+            "teacher": "",
+            "room": "313",
+            "startTime": "13:20",
+            "endTime": "14:00"
           }
         ],
         "6г": [
           {
             "number": 1,
-            "subject": "Математика",
+            "subject": "Биология",
             "teacher": "",
-            "room": "304",
+            "room": "316",
             "startTime": "08:00",
             "endTime": "08:40"
           },
           {
             "number": 2,
-            "subject": "История",
+            "subject": "Английский язык",
             "teacher": "",
-            "room": "412",
+            "room": "408/309",
             "startTime": "08:50",
             "endTime": "09:30"
           },
           {
             "number": 3,
-            "subject": "Английский язык",
+            "subject": "Русский язык",
             "teacher": "",
-            "room": "307/213",
+            "room": "410",
             "startTime": "09:45",
             "endTime": "10:25"
           },
           {
             "number": 4,
-            "subject": "Русский язык",
+            "subject": "Музыка",
             "teacher": "",
-            "room": "308",
+            "room": "21",
             "startTime": "10:40",
             "endTime": "11:20"
           },
           {
             "number": 5,
-            "subject": "Физическая культура",
+            "subject": "Математика",
             "teacher": "",
-            "room": "",
+            "room": "304",
             "startTime": "11:35",
             "endTime": "12:15"
           },
           {
             "number": 6,
-            "subject": "Литература",
-            "teacher": "",
-            "room": "409",
-            "startTime": "12:30",
-            "endTime": "13:10"
-          },
-          {
-            "number": 8,
-            "subject": "Россия -мои горизонты",
+            "subject": "Классный час",
             "teacher": "",
             "room": "304",
-            "startTime": "14:20",
-            "endTime": "15:00"
+            "startTime": "12:30",
+            "endTime": "13:10"
           }
         ],
         "7б": [
           {
             "number": 1,
-            "subject": "Физическая культура",
+            "subject": "Алгебра",
             "teacher": "",
-            "room": "",
+            "room": "308",
             "startTime": "08:00",
             "endTime": "08:40"
           },
           {
             "number": 2,
-            "subject": "Геометрия",
-            "teacher": "",
-            "room": "308",
-            "startTime": "08:50",
-            "endTime": "09:30"
-          },
-          {
-            "number": 3,
-            "subject": "География",
-            "teacher": "",
-            "room": "303",
-            "startTime": "09:45",
-            "endTime": "10:25"
-          },
-          {
-            "number": 4,
-            "subject": "Изобразительное искусство",
-            "teacher": "",
-            "room": "420",
-            "startTime": "10:40",
-            "endTime": "11:20"
-          },
-          {
-            "number": 5,
             "subject": "Труд (технология)",
             "teacher": "",
             "room": "420",
-            "startTime": "11:35",
-            "endTime": "12:15"
-          },
-          {
-            "number": 6,
-            "subject": "Русский язык",
-            "teacher": "",
-            "room": "405",
-            "startTime": "12:30",
-            "endTime": "13:10"
-          }
-        ],
-        "7в": [
-          {
-            "number": 3,
-            "subject": "Музыка",
-            "teacher": "",
-            "room": "21",
-            "startTime": "09:45",
-            "endTime": "10:25"
-          },
-          {
-            "number": 4,
-            "subject": "География",
-            "teacher": "",
-            "room": "303",
-            "startTime": "10:40",
-            "endTime": "11:20"
-          },
-          {
-            "number": 5,
-            "subject": "Информатика",
-            "teacher": "",
-            "room": "312,213",
-            "startTime": "11:35",
-            "endTime": "12:15"
-          },
-          {
-            "number": 6,
-            "subject": "Физическая культура",
-            "teacher": "",
-            "room": "",
-            "startTime": "12:30",
-            "endTime": "13:10"
-          },
-          {
-            "number": 7,
-            "subject": "Английский язык 2 группа",
-            "teacher": "",
-            "room": "403",
-            "startTime": "13:20",
-            "endTime": "14:00"
-          },
-          {
-            "number": 8,
-            "subject": "Вероятность и статистика 3'В0е8роятность и статистика",
-            "teacher": "",
-            "room": "",
-            "startTime": "14:20",
-            "endTime": "15:00"
-          }
-        ],
-        "7г": [
-          {
-            "number": 1,
-            "subject": "География",
-            "teacher": "",
-            "room": "303",
-            "startTime": "08:00",
-            "endTime": "08:40"
-          },
-          {
-            "number": 2,
-            "subject": "Английский язык",
-            "teacher": "",
-            "room": "403/309",
-            "startTime": "08:50",
-            "endTime": "09:30"
-          },
-          {
-            "number": 3,
-            "subject": "Русский язык",
-            "teacher": "",
-            "room": "409",
-            "startTime": "09:45",
-            "endTime": "10:25"
-          },
-          {
-            "number": 4,
-            "subject": "Физика",
-            "teacher": "",
-            "room": "310",
-            "startTime": "10:40",
-            "endTime": "11:20"
-          },
-          {
-            "number": 5,
-            "subject": "Вероятность и статистика",
-            "teacher": "",
-            "room": "307",
-            "startTime": "11:35",
-            "endTime": "12:15"
-          },
-          {
-            "number": 6,
-            "subject": "Геометрия",
-            "teacher": "",
-            "room": "307",
-            "startTime": "12:30",
-            "endTime": "13:10"
-          },
-          {
-            "number": 7,
-            "subject": "История",
-            "teacher": "",
-            "room": "411",
-            "startTime": "13:20",
-            "endTime": "14:00"
-          }
-        ],
-        "8а": [
-          {
-            "number": 3,
-            "subject": "Английский язык 2 гр",
-            "teacher": "",
-            "room": "222",
-            "startTime": "09:45",
-            "endTime": "10:25"
-          },
-          {
-            "number": 4,
-            "subject": "Музыка",
-            "teacher": "",
-            "room": "21",
-            "startTime": "10:40",
-            "endTime": "11:20"
-          },
-          {
-            "number": 5,
-            "subject": "Физика",
-            "teacher": "",
-            "room": "310",
-            "startTime": "11:35",
-            "endTime": "12:15"
-          },
-          {
-            "number": 6,
-            "subject": "Русский язык",
-            "teacher": "",
-            "room": "404",
-            "startTime": "12:30",
-            "endTime": "13:10"
-          },
-          {
-            "number": 7,
-            "subject": "Геометрия",
-            "teacher": "",
-            "room": "308",
-            "startTime": "13:20",
-            "endTime": "14:00"
-          },
-          {
-            "number": 8,
-            "subject": "История",
-            "teacher": "",
-            "room": "411",
-            "startTime": "14:20",
-            "endTime": "15:00"
-          }
-        ],
-        "8б": [
-          {
-            "number": 1,
-            "subject": "История",
-            "teacher": "",
-            "room": "410",
-            "startTime": "08:00",
-            "endTime": "08:40"
-          },
-          {
-            "number": 2,
-            "subject": "Физика",
-            "teacher": "",
-            "room": "310",
-            "startTime": "08:50",
-            "endTime": "09:30"
-          },
-          {
-            "number": 3,
-            "subject": "ОБЗР",
-            "teacher": "",
-            "room": "316",
-            "startTime": "09:45",
-            "endTime": "10:25"
-          },
-          {
-            "number": 4,
-            "subject": "Геометрия",
-            "teacher": "",
-            "room": "304",
-            "startTime": "10:40",
-            "endTime": "11:20"
-          },
-          {
-            "number": 5,
-            "subject": "Русский язык",
-            "teacher": "",
-            "room": "308",
-            "startTime": "11:35",
-            "endTime": "12:15"
-          },
-          {
-            "number": 6,
-            "subject": "Физическая культура",
-            "teacher": "",
-            "room": "",
-            "startTime": "12:30",
-            "endTime": "13:10"
-          },
-          {
-            "number": 7,
-            "subject": "Английский язык",
-            "teacher": "",
-            "room": "222/309",
-            "startTime": "13:20",
-            "endTime": "14:00"
-          }
-        ],
-        "8в": [
-          {
-            "number": 1,
-            "subject": "Физика",
-            "teacher": "",
-            "room": "310",
-            "startTime": "08:00",
-            "endTime": "08:40"
-          },
-          {
-            "number": 2,
-            "subject": "История",
-            "teacher": "",
-            "room": "411",
-            "startTime": "08:50",
-            "endTime": "09:30"
-          },
-          {
-            "number": 3,
-            "subject": "Гееометрия",
-            "teacher": "",
-            "room": "308",
-            "startTime": "09:45",
-            "endTime": "10:25"
-          },
-          {
-            "number": 4,
-            "subject": "Информатика",
-            "teacher": "",
-            "room": "313/312",
-            "startTime": "10:40",
-            "endTime": "11:20"
-          },
-          {
-            "number": 5,
-            "subject": "Химия",
-            "teacher": "",
-            "room": "213",
-            "startTime": "11:35",
-            "endTime": "12:15"
-          }
-        ],
-        "8г": [
-          {
-            "number": 1,
-            "subject": "Труд (технология)",
-            "teacher": "",
-            "room": "420",
-            "startTime": "08:00",
-            "endTime": "08:40"
-          },
-          {
-            "number": 2,
-            "subject": "Химия",
-            "teacher": "",
-            "room": "213",
-            "startTime": "08:50",
-            "endTime": "09:30"
-          },
-          {
-            "number": 3,
-            "subject": "Физика",
-            "teacher": "",
-            "room": "310",
-            "startTime": "09:45",
-            "endTime": "10:25"
-          },
-          {
-            "number": 4,
-            "subject": "Биология",
-            "teacher": "",
-            "room": "316",
-            "startTime": "10:40",
-            "endTime": "11:20"
-          },
-          {
-            "number": 5,
-            "subject": "Геометрия",
-            "teacher": "",
-            "room": "304",
-            "startTime": "11:35",
-            "endTime": "12:15"
-          },
-          {
-            "number": 6,
-            "subject": "Легкая атлетика",
-            "teacher": "",
-            "room": "",
-            "startTime": "12:30",
-            "endTime": "13:10"
-          },
-          {
-            "number": 7,
-            "subject": "Информационная безопасность",
-            "teacher": "",
-            "room": "313",
-            "startTime": "13:20",
-            "endTime": "14:00"
-          }
-        ],
-        "9а": [
-          {
-            "number": 1,
-            "subject": "Английский язык",
-            "teacher": "",
-            "room": "209",
-            "startTime": "08:00",
-            "endTime": "08:40"
-          },
-          {
-            "number": 2,
-            "subject": "Русский язык",
-            "teacher": "",
-            "room": "407",
             "startTime": "08:50",
             "endTime": "09:30"
           },
@@ -837,39 +487,39 @@
             "number": 3,
             "subject": "Литература",
             "teacher": "",
-            "room": "407",
+            "room": "405",
             "startTime": "09:45",
             "endTime": "10:25"
           },
           {
             "number": 4,
-            "subject": "Химия",
+            "subject": "Английский язык",
             "teacher": "",
-            "room": "213",
+            "room": "309/308",
             "startTime": "10:40",
             "endTime": "11:20"
           },
           {
             "number": 5,
-            "subject": "Геометрия",
+            "subject": "Физика",
             "teacher": "",
-            "room": "306",
+            "room": "310",
             "startTime": "11:35",
             "endTime": "12:15"
           },
           {
             "number": 6,
-            "subject": "География",
+            "subject": "Физическая культура",
             "teacher": "",
-            "room": "303",
+            "room": "",
             "startTime": "12:30",
             "endTime": "13:10"
           },
           {
             "number": 7,
-            "subject": "Физика",
+            "subject": "История",
             "teacher": "",
-            "room": "310",
+            "room": "412",
             "startTime": "13:20",
             "endTime": "14:00"
           },
@@ -877,91 +527,141 @@
             "number": 8,
             "subject": "Классный час",
             "teacher": "",
-            "room": "410",
+            "room": "308",
             "startTime": "14:20",
             "endTime": "15:00"
           }
         ],
-        "9б": [
-          {
-            "number": 2,
-            "subject": "Английский язык",
-            "teacher": "",
-            "room": "209/222",
-            "startTime": "08:50",
-            "endTime": "09:30"
-          },
-          {
-            "number": 3,
-            "subject": "Геометрия",
-            "teacher": "",
-            "room": "306",
-            "startTime": "09:45",
-            "endTime": "10:25"
-          },
-          {
-            "number": 4,
-            "subject": "Вероятность и статистика",
-            "teacher": "",
-            "room": "306",
-            "startTime": "10:40",
-            "endTime": "11:20"
-          },
-          {
-            "number": 5,
-            "subject": "История",
-            "teacher": "",
-            "room": "411",
-            "startTime": "11:35",
-            "endTime": "12:15"
-          },
-          {
-            "number": 6,
-            "subject": "Труд (технология)",
-            "teacher": "",
-            "room": "420",
-            "startTime": "12:30",
-            "endTime": "13:10"
-          },
-          {
-            "number": 7,
-            "subject": "География",
-            "teacher": "",
-            "room": "303",
-            "startTime": "13:20",
-            "endTime": "14:00"
-          },
-          {
-            "number": 8,
-            "subject": "Консультация",
-            "teacher": "",
-            "room": "313",
-            "startTime": "14:20",
-            "endTime": "15:00"
-          }
-        ],
-        "9в": [
+        "7в": [
           {
             "number": 1,
-            "subject": "Геометрия",
+            "subject": "Легкая атлетика",
             "teacher": "",
-            "room": "306",
+            "room": "",
             "startTime": "08:00",
             "endTime": "08:40"
           },
           {
             "number": 2,
-            "subject": "География",
+            "subject": "История",
             "teacher": "",
-            "room": "303",
+            "room": "412",
             "startTime": "08:50",
             "endTime": "09:30"
           },
           {
             "number": 3,
+            "subject": "Алгебра",
+            "teacher": "",
+            "room": "308",
+            "startTime": "09:45",
+            "endTime": "10:25"
+          },
+          {
+            "number": 4,
+            "subject": "Русский язык",
+            "teacher": "",
+            "room": "410",
+            "startTime": "10:40",
+            "endTime": "11:20"
+          },
+          {
+            "number": 5,
+            "subject": "Литература",
+            "teacher": "",
+            "room": "410",
+            "startTime": "11:35",
+            "endTime": "12:15"
+          },
+          {
+            "number": 6,
             "subject": "Биология",
             "teacher": "",
             "room": "300",
+            "startTime": "12:30",
+            "endTime": "13:10"
+          },
+          {
+            "number": 7,
+            "subject": "Физика",
+            "teacher": "",
+            "room": "310",
+            "startTime": "13:20",
+            "endTime": "14:00"
+          }
+        ],
+        "7г": [
+          {
+            "number": 1,
+            "subject": "Русский язык",
+            "teacher": "",
+            "room": "410",
+            "startTime": "08:00",
+            "endTime": "08:40"
+          },
+          {
+            "number": 2,
+            "subject": "Биология",
+            "teacher": "",
+            "room": "300",
+            "startTime": "08:50",
+            "endTime": "09:30"
+          },
+          {
+            "number": 3,
+            "subject": "Физическая культура",
+            "teacher": "",
+            "room": "",
+            "startTime": "09:45",
+            "endTime": "10:25"
+          },
+          {
+            "number": 4,
+            "subject": "Алгебра",
+            "teacher": "",
+            "room": "307",
+            "startTime": "10:40",
+            "endTime": "11:20"
+          },
+          {
+            "number": 5,
+            "subject": "Труд (технология)",
+            "teacher": "",
+            "room": "420",
+            "startTime": "11:35",
+            "endTime": "12:15"
+          },
+          {
+            "number": 6,
+            "subject": "Информатика",
+            "teacher": "",
+            "room": "313/312",
+            "startTime": "12:30",
+            "endTime": "13:10"
+          }
+        ],
+        "8а": [
+          {
+            "number": 1,
+            "subject": "(нет) / Английский..",
+            "teacher": "",
+            "room": "403",
+            "startTime": "08:00",
+            "endTime": "08:40"
+          },
+          {
+            "number": 2,
+            "subject": "Алгебра",
+            "teacher": "",
+            "room": "308",
+            "startTime": "08:50",
+            "endTime": "09:30"
+          },
+          {
+            "number": 3,
+            "subject": "Информационная безопасность",
+            "teacher": "",
+            "room": "313",
             "startTime": "09:45",
             "endTime": "10:25"
           },
@@ -975,9 +675,59 @@
           },
           {
             "number": 5,
-            "subject": "Английский язык",
+            "subject": "География",
             "teacher": "",
-            "room": "403/209",
+            "room": "303",
+            "startTime": "11:35",
+            "endTime": "12:15"
+          },
+          {
+            "number": 6,
+            "subject": "ОБЗР",
+            "teacher": "",
+            "room": "316",
+            "startTime": "12:30",
+            "endTime": "13:10"
+          },
+          {
+            "number": 7,
+            "subject": "Физическая культура",
+            "teacher": "",
+            "room": "",
+            "startTime": "13:20",
+            "endTime": "14:00"
+          },
+          {
+            "number": 8,
+            "subject": "(нет) / Английский..",
+            "teacher": "",
+            "room": "222",
+            "startTime": "14:20",
+            "endTime": "15:00"
+          }
+        ],
+        "8б": [
+          {
+            "number": 3,
+            "subject": "Физическая культура",
+            "teacher": "",
+            "room": "",
+            "startTime": "09:45",
+            "endTime": "10:25"
+          },
+          {
+            "number": 4,
+            "subject": "Физика",
+            "teacher": "",
+            "room": "310",
+            "startTime": "10:40",
+            "endTime": "11:20"
+          },
+          {
+            "number": 5,
+            "subject": "Биология",
+            "teacher": "",
+            "room": "300",
             "startTime": "11:35",
             "endTime": "12:15"
           },
@@ -985,41 +735,323 @@
             "number": 6,
             "subject": "Русский язык",
             "teacher": "",
-            "room": "406",
+            "room": "410",
             "startTime": "12:30",
             "endTime": "13:10"
           },
           {
             "number": 7,
-            "subject": "Литература",
+            "subject": "Алгебра",
             "teacher": "",
-            "room": "406",
+            "room": "304",
             "startTime": "13:20",
             "endTime": "14:00"
           },
           {
             "number": 8,
-            "subject": "Консультация",
+            "subject": "География",
             "teacher": "",
-            "room": "313/312",
+            "room": "303",
             "startTime": "14:20",
             "endTime": "15:00"
           }
         ],
-        "9г": [
+        "8в": [
           {
             "number": 1,
-            "subject": "Проектно- исследовательская деятельность",
+            "subject": "Литература",
             "teacher": "",
-            "room": "21",
+            "room": "405",
             "startTime": "08:00",
             "endTime": "08:40"
           },
           {
             "number": 2,
-            "subject": "Геометрия",
+            "subject": "Английский язык",
+            "teacher": "",
+            "room": "403/222",
+            "startTime": "08:50",
+            "endTime": "09:30"
+          },
+          {
+            "number": 3,
+            "subject": "Музыка",
+            "teacher": "",
+            "room": "21",
+            "startTime": "09:45",
+            "endTime": "10:25"
+          },
+          {
+            "number": 4,
+            "subject": "География",
+            "teacher": "",
+            "room": "303",
+            "startTime": "10:40",
+            "endTime": "11:20"
+          },
+          {
+            "number": 5,
+            "subject": "Физическая культура",
+            "teacher": "",
+            "room": "",
+            "startTime": "11:35",
+            "endTime": "12:15"
+          },
+          {
+            "number": 6,
+            "subject": "Алгебра",
+            "teacher": "",
+            "room": "308",
+            "startTime": "12:30",
+            "endTime": "13:10"
+          }
+        ],
+        "8г": [
+          {
+            "number": 1,
+            "subject": "Алгебра",
+            "teacher": "",
+            "room": "304",
+            "startTime": "08:00",
+            "endTime": "08:40"
+          },
+          {
+            "number": 2,
+            "subject": "География",
+            "teacher": "",
+            "room": "303",
+            "startTime": "08:50",
+            "endTime": "09:30"
+          },
+          {
+            "number": 3,
+            "subject": "Вероятность и статистика",
+            "teacher": "",
+            "room": "304",
+            "startTime": "09:45",
+            "endTime": "10:25"
+          },
+          {
+            "number": 4,
+            "subject": "Русский язык",
+            "teacher": "",
+            "room": "407",
+            "startTime": "10:40",
+            "endTime": "11:20"
+          },
+          {
+            "number": 5,
+            "subject": "Английский язык",
+            "teacher": "",
+            "room": "403",
+            "startTime": "11:35",
+            "endTime": "12:15"
+          },
+          {
+            "number": 6,
+            "subject": "История",
+            "teacher": "",
+            "room": "411",
+            "startTime": "12:30",
+            "endTime": "13:10"
+          },
+          {
+            "number": 7,
+            "subject": "ОБЗР",
+            "teacher": "",
+            "room": "316",
+            "startTime": "13:20",
+            "endTime": "14:00"
+          },
+          {
+            "number": 8,
+            "subject": "Классный час",
+            "teacher": "",
+            "room": "403",
+            "startTime": "14:20",
+            "endTime": "15:00"
+          }
+        ],
+        "9а": [
+          {
+            "number": 1,
+            "subject": "Труд (технология)",
+            "teacher": "",
+            "room": "420",
+            "startTime": "08:00",
+            "endTime": "08:40"
+          },
+          {
+            "number": 2,
+            "subject": "Алгебра",
             "teacher": "",
             "room": "306",
+            "startTime": "08:50",
+            "endTime": "09:30"
+          },
+          {
+            "number": 3,
+            "subject": "Русский язык",
+            "teacher": "",
+            "room": "407",
+            "startTime": "09:45",
+            "endTime": "10:25"
+          },
+          {
+            "number": 4,
+            "subject": "Информатика",
+            "teacher": "",
+            "room": "313",
+            "startTime": "10:40",
+            "endTime": "11:20"
+          },
+          {
+            "number": 5,
+            "subject": "Физическая культура",
+            "teacher": "",
+            "room": "",
+            "startTime": "11:35",
+            "endTime": "12:15"
+          },
+          {
+            "number": 7,
+            "subject": "Консультация",
+            "teacher": "",
+            "room": "213",
+            "startTime": "13:20",
+            "endTime": "14:00"
+          }
+        ],
+        "9б": [
+          {
+            "number": 1,
+            "subject": "Русский язык",
+            "teacher": "",
+            "room": "407",
+            "startTime": "08:00",
+            "endTime": "08:40"
+          },
+          {
+            "number": 2,
+            "subject": "Литература",
+            "teacher": "",
+            "room": "407",
+            "startTime": "08:50",
+            "endTime": "09:30"
+          },
+          {
+            "number": 3,
+            "subject": "Физическая культура",
+            "teacher": "",
+            "room": "",
+            "startTime": "09:45",
+            "endTime": "10:25"
+          },
+          {
+            "number": 4,
+            "subject": "Алгебра",
+            "teacher": "",
+            "room": "306",
+            "startTime": "10:40",
+            "endTime": "11:20"
+          },
+          {
+            "number": 5,
+            "subject": "ОБЗР",
+            "teacher": "",
+            "room": "316",
+            "startTime": "11:35",
+            "endTime": "12:15"
+          },
+          {
+            "number": 6,
+            "subject": "Английский язык",
+            "teacher": "",
+            "room": "209/222",
+            "startTime": "12:30",
+            "endTime": "13:10"
+          },
+          {
+            "number": 7,
+            "subject": "Консультация",
+            "teacher": "",
+            "room": "213",
+            "startTime": "13:20",
+            "endTime": "14:00"
+          }
+        ],
+        "9в": [
+          {
+            "number": 1,
+            "subject": "Физика",
+            "teacher": "",
+            "room": "310",
+            "startTime": "08:00",
+            "endTime": "08:40"
+          },
+          {
+            "number": 2,
+            "subject": "Русский язык",
+            "teacher": "",
+            "room": "406",
+            "startTime": "08:50",
+            "endTime": "09:30"
+          },
+          {
+            "number": 3,
+            "subject": "Труд (технология)",
+            "teacher": "",
+            "room": "420",
+            "startTime": "09:45",
+            "endTime": "10:25"
+          },
+          {
+            "number": 4,
+            "subject": "Английский язык 403//209",
+            "teacher": "",
+            "room": "",
+            "startTime": "10:40",
+            "endTime": "11:20"
+          },
+          {
+            "number": 5,
+            "subject": "Алгебра",
+            "teacher": "",
+            "room": "306",
+            "startTime": "11:35",
+            "endTime": "12:15"
+          },
+          {
+            "number": 6,
+            "subject": "Физическая культура",
+            "teacher": "",
+            "room": "",
+            "startTime": "12:30",
+            "endTime": "13:10"
+          },
+          {
+            "number": 7,
+            "subject": "Консультация",
+            "teacher": "",
+            "room": "213",
+            "startTime": "13:20",
+            "endTime": "14:00"
+          }
+        ],
+        "9г": [
+          {
+            "number": 1,
+            "subject": "Обществознание",
+            "teacher": "",
+            "room": "411",
+            "startTime": "08:00",
+            "endTime": "08:40"
+          },
+          {
+            "number": 2,
+            "subject": "Физическая культура",
+            "teacher": "",
+            "room": "",
             "startTime": "08:50",
             "endTime": "09:30"
           },
@@ -1033,7 +1065,7 @@
           },
           {
             "number": 4,
-            "subject": "Литература",
+            "subject": "Русский язык",
             "teacher": "",
             "room": "406",
             "startTime": "10:40",
@@ -1041,43 +1073,43 @@
           },
           {
             "number": 5,
-            "subject": "География",
+            "subject": "Химия",
             "teacher": "",
-            "room": "303",
+            "room": "213",
             "startTime": "11:35",
             "endTime": "12:15"
           },
           {
             "number": 6,
-            "subject": "Физика",
+            "subject": "Алгебра",
             "teacher": "",
-            "room": "310",
+            "room": "306",
             "startTime": "12:30",
             "endTime": "13:10"
           },
           {
             "number": 7,
-            "subject": "История",
-            "teacher": "",
-            "room": "410",
-            "startTime": "13:20",
-            "endTime": "14:00"
-          },
-          {
-            "number": 8,
             "subject": "Консультация",
             "teacher": "",
-            "room": "313/312",
-            "startTime": "14:20",
-            "endTime": "15:00"
+            "room": "213",
+            "startTime": "13:20",
+            "endTime": "14:00"
           }
         ],
         "10а (ГУМ)": [
           {
-            "number": 2,
-            "subject": "Информатика",
+            "number": 1,
+            "subject": "Английский язык",
             "teacher": "",
-            "room": "312",
+            "room": "209",
+            "startTime": "08:00",
+            "endTime": "08:40"
+          },
+          {
+            "number": 2,
+            "subject": "Физическая культура",
+            "teacher": "",
+            "room": "",
             "startTime": "08:50",
             "endTime": "09:30"
           },
@@ -1091,59 +1123,43 @@
           },
           {
             "number": 4,
-            "subject": "Геометрия",
+            "subject": "Основы экономики",
             "teacher": "",
-            "room": "305",
+            "room": "405",
             "startTime": "10:40",
             "endTime": "11:20"
           },
           {
             "number": 5,
-            "subject": "ОБЗР",
+            "subject": "Алгебра",
             "teacher": "",
-            "room": "316",
+            "room": "305",
             "startTime": "11:35",
             "endTime": "12:15"
           },
           {
             "number": 6,
-            "subject": "УК Актуальные вопросы истории России 20 века",
+            "subject": "Физика",
             "teacher": "",
-            "room": "411",
+            "room": "310",
             "startTime": "12:30",
             "endTime": "13:10"
-          },
-          {
-            "number": 7,
-            "subject": "Английский язык",
-            "teacher": "",
-            "room": "209",
-            "startTime": "13:20",
-            "endTime": "14:00"
-          },
-          {
-            "number": 8,
-            "subject": "Консультация",
-            "teacher": "",
-            "room": "300",
-            "startTime": "14:20",
-            "endTime": "15:00"
           }
         ],
         "10а (ЕН)": [
           {
             "number": 1,
-            "subject": "Биология",
+            "subject": "Химия",
             "teacher": "",
-            "room": "300",
+            "room": "213",
             "startTime": "08:00",
             "endTime": "08:40"
           },
           {
             "number": 2,
-            "subject": "Информатика",
+            "subject": "Физическая культура",
             "teacher": "",
-            "room": "312",
+            "room": "",
             "startTime": "08:50",
             "endTime": "09:30"
           },
@@ -1157,157 +1173,133 @@
           },
           {
             "number": 4,
-            "subject": "Геометрия",
+            "subject": "Основы экономики",
             "teacher": "",
-            "room": "305",
+            "room": "405",
             "startTime": "10:40",
             "endTime": "11:20"
           },
           {
             "number": 5,
-            "subject": "ОБЗР",
+            "subject": "Алгебра",
             "teacher": "",
-            "room": "316",
+            "room": "305",
             "startTime": "11:35",
             "endTime": "12:15"
           },
           {
             "number": 6,
-            "subject": "Английский язык",
+            "subject": "Физика",
             "teacher": "",
-            "room": "209",
+            "room": "310",
             "startTime": "12:30",
             "endTime": "13:10"
-          },
-          {
-            "number": 7,
-            "subject": "Избранные вопросы биологии",
-            "teacher": "",
-            "room": "300",
-            "startTime": "13:20",
-            "endTime": "14:00"
-          },
-          {
-            "number": 8,
-            "subject": "К''оКноснулсьутлаьцитая ц30и0я",
-            "teacher": "",
-            "room": "",
-            "startTime": "14:20",
-            "endTime": "15:00"
           }
         ],
         "10б": [
           {
             "number": 1,
-            "subject": "ОБЗР",
+            "subject": "Английский язык",
             "teacher": "",
-            "room": "316",
+            "room": "222",
             "startTime": "08:00",
             "endTime": "08:40"
           },
           {
             "number": 2,
-            "subject": "Геометрия",
+            "subject": "Физика",
             "teacher": "",
-            "room": "305",
+            "room": "310",
             "startTime": "08:50",
             "endTime": "09:30"
           },
           {
             "number": 3,
-            "subject": "Информатика",
+            "subject": "Алгебра",
             "teacher": "",
-            "room": "313/312",
+            "room": "305",
             "startTime": "09:45",
             "endTime": "10:25"
           },
           {
             "number": 4,
-            "subject": "История",
+            "subject": "Русский язык",
             "teacher": "",
-            "room": "410",
+            "room": "408",
             "startTime": "10:40",
             "endTime": "11:20"
           },
           {
             "number": 5,
-            "subject": "Литература",
+            "subject": "Информатика",
             "teacher": "",
-            "room": "408",
+            "room": "313/312",
             "startTime": "11:35",
             "endTime": "12:15"
           },
           {
             "number": 6,
-            "subject": "Геометрия",
+            "subject": "Химия",
             "teacher": "",
-            "room": "305",
+            "room": "213",
             "startTime": "12:30",
             "endTime": "13:10"
           },
           {
-            "number": 7,
-            "subject": "Физическая культура",
+            "number": 8,
+            "subject": "Консультация",
             "teacher": "",
-            "room": "",
-            "startTime": "13:20",
-            "endTime": "14:00"
+            "room": "300",
+            "startTime": "14:20",
+            "endTime": "15:00"
           }
         ],
         "11а": [
           {
-            "number": 2,
-            "subject": "ОБЗР",
-            "teacher": "",
-            "room": "316",
-            "startTime": "08:50",
-            "endTime": "09:30"
-          },
-          {
             "number": 3,
-            "subject": "Геометрия",
+            "subject": "Химия",
             "teacher": "",
-            "room": "305",
+            "room": "213",
             "startTime": "09:45",
             "endTime": "10:25"
           },
           {
             "number": 4,
-            "subject": "Английский язык",
+            "subject": "Алгебра",
             "teacher": "",
-            "room": "209",
+            "room": "305",
             "startTime": "10:40",
             "endTime": "11:20"
           },
           {
             "number": 5,
-            "subject": "Обществознание",
+            "subject": "Английский язык",
             "teacher": "",
-            "room": "410",
+            "room": "209",
             "startTime": "11:35",
             "endTime": "12:15"
           },
           {
             "number": 6,
-            "subject": "Русский язык",
+            "subject": "Основы экономики",
             "teacher": "",
-            "room": "408",
+            "room": "405",
             "startTime": "12:30",
             "endTime": "13:10"
           },
           {
             "number": 7,
-            "subject": "История",
+            "subject": "Английский язык",
             "teacher": "",
-            "room": "405",
+            "room": "209",
             "startTime": "13:20",
             "endTime": "14:00"
           },
           {
             "number": 8,
-            "subject": "Физика",
+            "subject": "Классный час",
             "teacher": "",
-            "room": "310",
+            "room": "305",
             "startTime": "14:20",
             "endTime": "15:00"
           }
@@ -1315,9 +1307,9 @@
         "11б (ТЕХ)": [
           {
             "number": 1,
-            "subject": "Биология",
+            "subject": "Классный час",
             "teacher": "",
-            "room": "405",
+            "room": "305",
             "startTime": "08:00",
             "endTime": "08:40"
           },
@@ -1331,101 +1323,117 @@
           },
           {
             "number": 3,
-            "subject": "Физическая культура",
+            "subject": "Научные основы физики",
             "teacher": "",
-            "room": "",
+            "room": "310",
             "startTime": "09:45",
             "endTime": "10:25"
           },
           {
             "number": 4,
-            "subject": "Литература",
+            "subject": "Английский язык",
             "teacher": "",
-            "room": "408",
+            "room": "222",
             "startTime": "10:40",
             "endTime": "11:20"
           },
           {
             "number": 5,
-            "subject": "Геометрия",
+            "subject": "Русский язык",
             "teacher": "",
-            "room": "305",
+            "room": "408",
             "startTime": "11:35",
             "endTime": "12:15"
           },
           {
             "number": 6,
-            "subject": "Обществознание",
+            "subject": "Алгебра",
             "teacher": "",
-            "room": "410",
+            "room": "305",
             "startTime": "12:30",
             "endTime": "13:10"
           },
           {
             "number": 7,
-            "subject": "Геометрия",
+            "subject": "Алгебра",
             "teacher": "",
             "room": "305",
             "startTime": "13:20",
             "endTime": "14:00"
+          },
+          {
+            "number": 8,
+            "subject": "Физика",
+            "teacher": "",
+            "room": "310",
+            "startTime": "14:20",
+            "endTime": "15:00"
           }
         ],
         "11б (ЕН)": [
           {
             "number": 1,
-            "subject": "Химия",
+            "subject": "Классный час",
             "teacher": "",
-            "room": "213",
+            "room": "305",
             "startTime": "08:00",
             "endTime": "08:40"
           },
           {
             "number": 2,
-            "subject": "Биология",
+            "subject": "Информатика",
             "teacher": "",
-            "room": "405",
+            "room": "312",
             "startTime": "08:50",
             "endTime": "09:30"
           },
           {
             "number": 3,
-            "subject": "Физическая культура",
+            "subject": "Аглийский язык",
             "teacher": "",
-            "room": "",
+            "room": "222",
             "startTime": "09:45",
             "endTime": "10:25"
           },
           {
             "number": 4,
-            "subject": "Литература",
+            "subject": "Химия",
             "teacher": "",
-            "room": "408",
+            "room": "213",
             "startTime": "10:40",
             "endTime": "11:20"
           },
           {
             "number": 5,
-            "subject": "Геометрия",
+            "subject": "Русский язык",
             "teacher": "",
-            "room": "305",
+            "room": "408",
             "startTime": "11:35",
             "endTime": "12:15"
           },
           {
             "number": 6,
-            "subject": "Обществознание",
+            "subject": "Алгебра",
             "teacher": "",
-            "room": "410",
+            "room": "305",
             "startTime": "12:30",
             "endTime": "13:10"
           },
           {
             "number": 7,
-            "subject": "Геометрия",
+            "subject": "Алгебра",
             "teacher": "",
             "room": "305",
             "startTime": "13:20",
             "endTime": "14:00"
+          },
+          {
+            "number": 8,
+            "subject": "Физика",
+            "teacher": "",
+            "room": "310",
+            "startTime": "14:20",
+            "endTime": "15:00"
           }
         ]
       }
